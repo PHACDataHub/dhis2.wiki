@@ -1,5 +1,3 @@
-# Resources
-
 ## Documents
 
 1)  [DHIS2 User Manual](https://docs.dhis2.org/es_419/full/use/user-guides/dhis-core-version-234/dhis2-user-manual.pdf)
