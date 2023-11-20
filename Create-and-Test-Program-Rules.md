@@ -40,5 +40,6 @@ Tacker Capture -> (In the left Bar) Click Registration and Data Entry ->  (In th
 5) Add information to this dialog box
 6) If "Race other" was accidentally checked off and information entered into the dilog box, unchecking the checkbox should give you a warning stating that "the contents of the dialog box will be cleared by your last action". Click "Ok" - This should clear and hide the text box and uncheck the condition option. 
 
+7) Ensure any follow-up rules are still working (Eg. in the same stage, scroll down to Indigenous status and select "First Nations" from the dropdown menu. This should automatically show another dropdown box below the Indigenous Status Variable titled "First Nations Status". If this box does not appear, refresh the page. Make sure you also check the race variable to see that the dialog box is still hidden if Race-other is not checked off after refreshing. 
 
 
